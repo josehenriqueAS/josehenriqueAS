@@ -1,6 +1,6 @@
 # Olá, eu sou o José Henrique 👋
 
-Estudante de **Ciência da Computação na FURB**, em Blumenau/SC. Gosto de entender como as coisas funcionam por dentro, da modelagem de um sistema orientado a objetos até um robô programado em Arduino. Busco oportunidades de **estágio ou primeiro emprego em TI**.
+Estudante de **Ciência da Computação na FURB** e de **Análise e Desenvolvimento de Sistemas na Uninter**, em Santa Catarina. Gosto de entender como as coisas funcionam por dentro, da modelagem de um sistema orientado a objetos até um robô programado em Arduino. Busco oportunidades de **estágio ou primeiro emprego em TI**.
 
 ## 🛠️ Tecnologias e conceitos
 
@@ -10,6 +10,10 @@ Estudante de **Ciência da Computação na FURB**, em Blumenau/SC. Gosto de ente
 - **Modelagem:** diagramas de classes UML
 - **Hardware:** Arduino (C++), Visuino, Assembly 8086
 - **Ferramentas:** Git, GitHub, VS Code, IntelliJ IDEA
+
+🌱 **Aprendendo agora:** desenvolvimento web e banco de dados
+
+🌎 **Idiomas:** português (nativo) e inglês (intermediário/avançado)
 
 ## 📌 Projetos em destaque
 
