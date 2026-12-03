@@ -21,7 +21,7 @@ Estudante de **Ciência da Computação na FURB** e de **Análise e Desenvolvime
 
 | Projeto | Descrição |
 |---|---|
-| [**GiroBlu**](https://github.com/josehenriqueAS/giroblu-poo) | Sistema de bicicletas e patinetes compartilhados em Java + Swing, com 49 testes JUnit. Trabalho em equipe; fui responsável pela modelagem UML. |
+| [**GiroBlu**](https://github.com/josehenriqueAS/giroblu-poo) | Sistema de bicicletas e patinetes compartilhados em Java + Swing, com 49 testes JUnit. Trabalho em equipe. |
 | [**Robô seguidor de linha**](https://github.com/josehenriqueAS/robo-seguidor-linha) | Robô em Arduino com LCD e busca da linha com memória (flip-flop), simulado no Velxio. Tem blog e vídeo. |
 | [**Sonora**](https://github.com/josehenriqueAS/sonora-poo) | Plataforma de streaming em Java que aplica herança, interfaces e polimorfismo. |
 | [**Lig 4**](https://github.com/josehenriqueAS/lig4-java) | Jogo Lig 4 contra o computador, no terminal. Meu primeiro projeto. |
